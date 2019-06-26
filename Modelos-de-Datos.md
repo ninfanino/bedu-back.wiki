@@ -18,6 +18,6 @@
 ## Nombre de la tabla: Found
    {
      path:    String
-     coordinates: array [lat, long]
+     coordinates: object {lat, long}
      phone:     String
    }
