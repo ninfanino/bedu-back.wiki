@@ -19,5 +19,5 @@
    {
      path:    |RUTA DE LA IMAGEN|
      address: |UBICACION|
-     tel:     |TELEFONO|
+     phone:     |TELEFONO|
    }
