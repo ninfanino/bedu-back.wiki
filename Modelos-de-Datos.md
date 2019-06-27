@@ -6,7 +6,7 @@
      race: string
      
    }
-   }
+   
 # Blog
 ## Nombre de la tabla: Entries
    {
