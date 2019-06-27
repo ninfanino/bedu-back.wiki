@@ -1,8 +1,10 @@
 # Tinder
 ## Nombre de la tabla: Tinder
    {
-     name:   string
+     name: string
+
      dogname: string
+
      race: string
      
    }
