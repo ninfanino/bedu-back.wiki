@@ -7,7 +7,6 @@
      
    }
    }
-
 # Blog
 ## Nombre de la tabla: Entries
    {
