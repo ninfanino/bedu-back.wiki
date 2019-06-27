@@ -1,6 +1,7 @@
 # Tinder
 ## Nombre de la tabla: Tinder
    {
+     
      name: string
 
      dogname: string
