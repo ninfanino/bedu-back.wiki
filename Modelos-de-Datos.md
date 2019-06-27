@@ -27,14 +27,21 @@
 # Adopciones
 ## Nombre de la tabla: Adopted
    {
+    
      path:    string
+    
      dogname: string
-   }
+ 
+  }
 
 # Perros Encontrados
 ## Nombre de la tabla: Found
    {
+     
      path:    String
+     
      coordinates: object {lat, long}
+     
      phone:     String
-   }
+  
+ }
