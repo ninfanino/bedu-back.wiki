@@ -1,3 +1,13 @@
+# Tinder
+## Nombre de la tabla: Tinder
+   {
+     name:   string
+     dogname: string
+     race: string
+     
+   }
+   }
+
 # Blog
 ## Nombre de la tabla: Entries
    {
