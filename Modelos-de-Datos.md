@@ -13,11 +13,16 @@
 # Blog
 ## Nombre de la tabla: Entries
    {
+     
      path: string
+    
      title: string
+    
      date: date
+    
      info: string
-   }
+   
+}
 
 # Adopciones
 ## Nombre de la tabla: Adopted
